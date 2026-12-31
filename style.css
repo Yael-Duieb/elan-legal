@@ -18,4 +18,4 @@ a { color: var(--acc); }
 .note { border-left: 4px solid var(--acc); padding: 8px 14px; margin: 14px 0; background: rgba(31, 107, 255, 0.08); border-radius: 0 12px 12px 0; }
 nav { margin-top: 40px; color: var(--mut); font-size: 15px; }
 nav a { margin-right: 14px; }
-ul { padding-left: 22px; }
+ul, ol { padding-left: 22px; }
